@@ -102,18 +102,19 @@ Each row represents a single casualty.
 # Competition Policies
 ## Code of Conduct
 ### AI and Online Sources
+* You may not put this data into an LLM. 
 * Analysis in this competition should reflect your own work; although we cannot prohibit AI, you should not depend on it in your analysis. Obvious or extreme usage of LLMs will be considered in judging.
-* Your team must include citations for forums (Stack Overflow), textbooks, and other references
-* You must provide a link to any AI chat conversations used
+* Your team must include citations for forums (Stack Overflow), textbooks, and other references.
+* You must provide a link to any AI chat conversations used.
 * You must list all citations (including the original study’s citation found at the bottom of this `README`) at the end of your code notebook. Failure in doing so will result in a large point deduction during judging.
-* You may reuse code from your own research or class projects
+* You may reuse code from your own research or class projects.
 * Citations should be listed in the code notebook file, presentation media, or a separate document.
 
 ## Analysis
-* Must answer a question that your team chooses
-* All types of data modeling are allowed
-* All coding languages are allowed
-* Your team may use the NYC Open Data visualization tool, but only for exploratory data analysis.
+* You must answer a question that your team chooses.
+* All types of data modeling are allowed.
+* All coding languages are allowed.
+* If previous research has been done on this topic, you may not copy the study.
 
 ## Submission Requirements
 * You and your team should submit the following to your Google Drive folder:
