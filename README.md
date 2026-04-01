@@ -11,7 +11,7 @@ This Git repository contains this `README` file and the dataset in a `CSV` forma
 Please do not attempt to push changes to this repository - it is read-only for participants.
 
 ## Data Dictionary
-### For Hire Vehicles (FHV) - Active
+
 #### About
 The dataset you will be working with is an Injury/Illness Summary - Casualty Data. The dataset is updated every month and released by the Department of Transportation. Every obervation records one railroad-related casualty from the last 6 years; the DoT defines casualties as "reportable fatalities, or illnesses arising from the operation of a railroad." Each observation includes, among other details, information about the railroad name and code, date, time, state, and type of person. The dataset includes 37,600 records across 70 columns and uniquely identifies observations by the Incident Number column. 
 
