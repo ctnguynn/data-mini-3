@@ -8,12 +8,15 @@ This Git repository contains this `README` file and the dataset in a `CSV` forma
 2. Load the data from `Injury_Illness_Summary_-_Casualty_Data.zip`: Click on the file, click “View Raw”, and download. 
 3. Come up with a question to answer with data analysis. Analyze the dataset and prepare a presentation of your findings.
 4. Submit your files to your team’s Google Drive folder. Submission materials should include: your code notebook file, presentation media, citations to all outside resources, and a video file/link to the presentation.
+5. Present! You must fit your presentation within a 10-minute timeframe.
 Please do not attempt to push changes to this repository - it is read-only for participants.
+
+The analysis period will run from ~11:30 am to 4:30 pm. You and your team may stay in the room, Wilkinson 126, or leave during the analysis period (to get food, analyze in another room, etc.). You and your team must be back in Wilkinson 126 by 4:30 pm to submit your presentation materials.
 
 ## Data Dictionary
 
 #### About
-The dataset you will be working with is an Injury/Illness Summary - Casualty Data. The dataset is updated every month and released by the Department of Transportation. Every obervation records one railroad-related casualty from the last 6 years; the DoT defines casualties as "reportable fatalities, or illnesses arising from the operation of a railroad." Each observation includes, among other details, information about the railroad name and code, date, time, state, and type of person. The dataset includes 37,600 records across 70 columns and uniquely identifies observations by the Incident Number column. 
+The dataset you will be working with is an Injury/Illness Summary - Casualty Data. The dataset is updated every month and released by the Department of Transportation. Every observation records one railroad-related casualty from the last 6 years; the DoT defines casualties as "reportable fatalities, or illnesses arising from the operation of a railroad." Each observation includes, among other details, information about the railroad name and code, date, time, state, and type of person. The dataset includes 37,600 records across 70 columns and uniquely identifies observations by the Incident Number column. 
 
 Data Source: Department of Transportation (DoT)
 
