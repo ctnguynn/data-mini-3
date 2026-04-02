@@ -1,11 +1,11 @@
 # Data-Mini-3
-Welcome to Data Mini #3! You and your teammates will have from from 11 am to 5:30 pm on Saturday, April 4th, to explore and submit a presentation about your data analysis. 
+Welcome to Data Mini #3! You and your teammates will have from 11 am to 5:30 pm on Saturday, April 4th, to explore and submit a presentation about your data analysis. 
 
-This Git repository contains this `README` file and the dataset in a `CSV` format. We recommend you use Duke's Container Manager to access your preferred IDE. 
+This Git repository contains this `README` file and the dataset in a `CSV` format. If you are a Duke student, we recommend you use Duke's Container Manager to access your preferred IDE. 
 
 ## How to Participate
 1. Fork the repository emailed to you by trisha.iyer@duke.edu 
-2. Load the data from `For_Hire_Vehicles_(FHV)_-_Active_20260219.csv.zip`: Click on the file, click “View Raw”, and download. 
+2. Load the data from `Injury_Illness_Summary_-_Casualty_Data.zip`: Click on the file, click “View Raw”, and download. 
 3. Come up with a question to answer with data analysis. Analyze the dataset and prepare a presentation of your findings.
 4. Submit your files to your team’s Google Drive folder. Submission materials should include: your code notebook file, presentation media, citations to all outside resources, and a video file/link to the presentation.
 Please do not attempt to push changes to this repository - it is read-only for participants.
@@ -125,9 +125,9 @@ Each row represents a single casualty.
 * Your team’s Google Drive folder contents will not be accessible to view, comment on, or edit by any other team.
 
 ## Judging
-* Winners will be announced at the end of the following week (CHECK WITH CHELSEA WHEN)
+* Winners will be announced by April 11th.
 * As stated earlier, you must come up with a question that your team will use to guide your statistical analysis. 
-* A fair evaluation will be justified by multiple people deciding on competition winners.
+* A fair evaluation will be justified by the Statistical Science Majors Union's Competitions and Opportunities Committee.
 * The judging criteria is as follows:
 1) Communication: Clarity of presentation, logical structure, and ability to explain findings to a broad audience. - 20%
 2) Creativity & Insight: Depth of analysis, creativity in approach, and ability to identify meaningful patterns. - 40%
@@ -135,9 +135,6 @@ Each row represents a single casualty.
 4) Visualization & Design: Effective use of charts and visuals to support your conclusions. - 25%
 5) Technical Soundness: Appropriate use of statistical methods, reasonable assumptions, and valid interpretations. - 10%
 * This will be prioritized more than the experience level of the statistical methods your team members used. This will account for differing experience levels across competitors
-
-## Other Competitions from SSMU
-Stay tuned for more Data Mini competitions in the 26-27 school year, along with the Projects program launching in the fall from SSMU!
 
 ## Dataset Acknowledgment
 This project utilizes the Injury/Illness Summary - Casualty Data dataset, maintained and publicly released by the Department of Transportation through <data.transportation.gov>. We are grateful to the Department of Trasnportation for making this valuable public resource freely available for research and analysis.
@@ -148,11 +145,12 @@ Federal Railroad Administration. (2026). Injury/Illness Summary - Casualty Data 
 This citation must be included at the end of your code notebook.
 
 ## About This Event
-Data Mini #2 was organized by Duke's Statistical Science Majors Union - Competitions and Opportunities Committee. Contributing members of the committee and the SSMU executive team are listed below:
+Data Mini #3 was organized by Duke's Statistical Science Majors Union - Competitions and Opportunities Committee. Contributing members of the committee and the SSMU executive team are listed below:
 * Hanna Chee, ‘29
 * Trisha Iyer, ‘28
 * Hyunjin Lee, ‘27
 * Susan Li, ‘29
+* Phillip Lin, '27
 * Liane Ma, ‘27
 * Chelsea Nguyen, ‘28
 * Cooper Ruffing, ‘27
